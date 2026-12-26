@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "pipewire-quantum-xrun-matrix-csv"
+version = "1.0.0"
+readme = "README.md"
+requires-python = ">=3.9"
+description = "PipeWire_Quantum_XRUN_Matrix_CSV"
+[project.scripts]
+pipewire-quantum-xrun-matrix-csv = "pipewire_quantum_xrun_matrix_csv:main"
+[project.urls]
+Homepage = "https://github.com/Spaceman4u42/PipeWire_Quantum_XRUN_Matrix_CSV"
+Storefront = "https://Spaceman4u42.github.io"
+Funding = "https://paypal.me/JonathanDurbin111"
+Sponsor = "https://github.com/sponsors/Spaceman4u42"
